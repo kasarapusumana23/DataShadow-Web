@@ -30,7 +30,6 @@ DataShadow Web challenges this approach by performing sensitive computations loc
 - Payload size comparison
 
 ## System Architecture
-
 ```mermaid
 flowchart TD
     A[Personal Profile] --> B[Browser-side Classification]
